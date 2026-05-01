@@ -1,4 +1,4 @@
-# Autoregressive Image Generation with Masked Bit Modeling
+# [ICML 2026] Autoregressive Image Generation with Masked Bit Modeling
 
 <div align="center">
 
